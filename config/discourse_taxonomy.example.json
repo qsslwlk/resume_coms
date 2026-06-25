@@ -1,0 +1,116 @@
+{
+  "stance": {
+    "allowed": ["supportive", "hostile", "ambivalent", "unclear"],
+    "aliases": {
+      "pro": "supportive",
+      "favorable": "supportive",
+      "against": "hostile",
+      "opposed": "hostile",
+      "mixed": "ambivalent",
+      "unknown": "unclear"
+    }
+  },
+  "macro_frames": [
+    "purchasing_power",
+    "institutional_trust",
+    "elite_critique",
+    "identity_security",
+    "social_justice",
+    "economic_management",
+    "media_legitimacy",
+    "personal_credibility",
+    "policy_feasibility",
+    "unclear",
+    "other"
+  ],
+  "frame_aliases": {
+    "pouvoir_achat": "purchasing_power",
+    "inflation": "purchasing_power",
+    "prix": "purchasing_power",
+    "medias": "media_legitimacy",
+    "media": "media_legitimacy",
+    "elite": "elite_critique",
+    "oligarchie": "elite_critique",
+    "programme": "policy_feasibility",
+    "credibilite": "personal_credibility"
+  },
+  "argument_family": {
+    "allowed": [
+      "lived_experience",
+      "economic_claim",
+      "moral_claim",
+      "competence_claim",
+      "hypocrisy_accusation",
+      "media_bias_claim",
+      "identity_claim",
+      "policy_detail",
+      "personal_attack",
+      "question_or_request",
+      "unclear",
+      "other"
+    ],
+    "aliases": {
+      "experience": "lived_experience",
+      "economy": "economic_claim",
+      "morality": "moral_claim",
+      "competence": "competence_claim",
+      "attack": "personal_attack",
+      "question": "question_or_request"
+    }
+  },
+  "tone": {
+    "allowed": [
+      "approving",
+      "critical",
+      "angry",
+      "ironic",
+      "worried",
+      "hopeful",
+      "neutral",
+      "unclear",
+      "other"
+    ],
+    "aliases": {
+      "positive": "approving",
+      "negative": "critical",
+      "sarcastic": "ironic",
+      "fearful": "worried"
+    }
+  },
+  "rhetorical_register": {
+    "allowed": [
+      "argumentative",
+      "testimonial",
+      "slogan",
+      "insult",
+      "question",
+      "irony",
+      "factual",
+      "emotional",
+      "unclear",
+      "other"
+    ],
+    "aliases": {
+      "personal_testimony": "testimonial",
+      "sarcasm": "irony",
+      "data": "factual"
+    }
+  },
+  "reception_type": {
+    "allowed": [
+      "adhesion",
+      "rejection",
+      "factual_objection",
+      "moral_rejection",
+      "irony",
+      "displacement",
+      "unclear"
+    ],
+    "aliases": {
+      "support": "adhesion",
+      "hostility": "rejection",
+      "fact_check": "factual_objection",
+      "sarcasm": "irony"
+    }
+  }
+}

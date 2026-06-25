@@ -1,0 +1,20 @@
+videos:
+  - video_id: "V0xwB3ctfHo"
+    video_url: "https://www.youtube.com/watch?v=V0xwB3ctfHo"
+    source_actor: "LFI"
+    channel_label: "Jean-Luc Melenchon"
+    sequence: "pouvoir_achat"
+    topic: "pouvoir_achat"
+    label: "Pouvoir d'achat : ce que nous allons faire - Clip officiel"
+    active: true
+    max_comments_per_run: 100
+
+  - video_id: "A4FMuKKdQto"
+    video_url: "https://www.youtube.com/watch?v=A4FMuKKdQto"
+    source_actor: "RN"
+    channel_label: "BFMTV"
+    sequence: "pouvoir_achat"
+    topic: "pouvoir_achat"
+    label: "Interview de Jordan Bardella"
+    active: true
+    max_comments_per_run: 100

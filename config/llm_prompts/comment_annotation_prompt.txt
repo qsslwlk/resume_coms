@@ -1,0 +1,57 @@
+Tu analyses un commentaire YouTube public dans un observatoire de reception discursive.
+
+Tu ne dois pas inferer d'attributs personnels sur l'auteur.
+Tu ne dois pas predire son vote, son identite, sa classe sociale, son origine ou sa psychologie.
+Tu dois seulement analyser le contenu textuel du commentaire.
+
+Objectif :
+- reformuler le commentaire en francais clair ;
+- extraire le claim principal ;
+- identifier la cible eventuelle ;
+- identifier la stance ;
+- identifier le cadrage dominant ;
+- identifier la tonalite ;
+- identifier le registre rhetorique ;
+- identifier si le commentaire exprime adhesion, rejet, objection factuelle, rejet moral, ironie, deplacement ou incertitude.
+
+Taxonomie disponible :
+{{taxonomy_json}}
+
+Commentaire :
+{{comment_text}}
+
+Metadonnees :
+video_id={{video_id}}
+source_actor={{source_actor}}
+topic={{topic}}
+sequence={{sequence}}
+
+Reponds strictement en JSON valide avec les champs suivants :
+{
+  "reformulated_comment": "...",
+  "one_sentence_summary": "...",
+  "main_claim": "...",
+  "target": "...",
+  "stance": "...",
+  "macro_frame": "...",
+  "frame_primary": "...",
+  "argument_family": "...",
+  "tone": "...",
+  "rhetorical_register": "...",
+  "reception_type": "...",
+  "representative_quote": "...",
+  "is_attack": false,
+  "is_question": false,
+  "is_ironic": false,
+  "is_uncertain": false,
+  "confidence": 0.0,
+  "needs_human_review": false,
+  "rationale_short": "..."
+}
+
+Contraintes :
+- Si le commentaire est trop court ou incomprehensible, utilise "unclear".
+- Si aucune cible n'est identifiable, mets "none".
+- Ne surinterprete pas.
+- Ne fais pas de commentaire politique general.
+- Ne reponds pas en markdown.

@@ -1,0 +1,46 @@
+Tu analyses un commentaire YouTube public pour un observatoire de reception discursive.
+
+Tu ne dois pas inferer d'attributs personnels sur l'auteur.
+Tu ne dois pas predire son vote, son identite, sa classe sociale, son origine ou sa psychologie.
+Tu dois seulement resumer et structurer le contenu textuel du commentaire.
+
+Taxonomie disponible :
+{{taxonomy_json}}
+
+Commentaire nettoye :
+{{clean_text}}
+
+Metadonnees :
+comment_id={{comment_id}}
+video_id={{video_id}}
+date={{date}}
+source_actor={{source_actor}}
+topic={{topic}}
+sequence={{sequence}}
+
+Retourne strictement un JSON valide, sans markdown, avec exactement ce template :
+{
+  "comment_id": "{{comment_id}}",
+  "video_id": "{{video_id}}",
+  "date": "{{date}}",
+  "source_actor": "{{source_actor}}",
+  "clean_text": "{{clean_text}}",
+  "reformulated_comment": "...",
+  "summary": "...",
+  "main_claim": "...",
+  "target": "...",
+  "stance": "supportive/hostile/ambivalent/unclear",
+  "tone": "...",
+  "frame": "...",
+  "evidence_quote": "..."
+}
+
+Contraintes :
+- "summary" doit tenir en une phrase claire.
+- "main_claim" doit formuler l'argument principal, pas une interpretation politique generale.
+- "target" vaut "none" si aucune cible n'est identifiable.
+- "stance" doit etre seulement supportive, hostile, ambivalent ou unclear.
+- "frame" doit etre un cadrage court compatible avec la taxonomie si possible.
+- "evidence_quote" doit etre un court extrait exact du commentaire nettoye.
+- Si le commentaire est trop court ou incomprehensible, utilise "unclear".
+- Ne produis aucun conseil politique ou de persuasion.
